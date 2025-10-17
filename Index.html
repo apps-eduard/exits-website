@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  
+  <!-- Primary Meta Tags -->
+  <title>ExITS — Expert IT Solutions | Smart Solutions. Real Results.</title>
+  <meta name="title" content="ExITS — Expert IT Solutions | Smart Solutions. Real Results." />
+  <meta name="description" content="Leading IT solutions provider in the Philippines. Custom software development, cloud services, cybersecurity, and business automation for startups to enterprises." />
+  <meta name="keywords" content="IT solutions Philippines, custom software development, cloud services, cybersecurity, business automation, web development, mobile apps" />
+  <meta name="author" content="ExITS - Expert IT Solutions" />
+  <meta name="robots" content="index, follow" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://exits.ph/" />
+  <meta property="og:title" content="ExITS — Expert IT Solutions" />
+  <meta property="og:description" content="Smart Solutions. Real Results. Custom software, cloud, cybersecurity, and business automation in the Philippines." />
+  <meta property="og:image" content="https://exits.ph/og-image.jpg" />
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://exits.ph/" />
+  <meta property="twitter:title" content="ExITS — Expert IT Solutions" />
+  <meta property="twitter:description" content="Smart Solutions. Real Results. Leading IT solutions provider in the Philippines." />
+  <meta property="twitter:image" content="https://exits.ph/twitter-image.jpg" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css" />
+  
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <!-- Logo SVG: wordmark with stylized X node -->
+        <svg width="160" height="34" viewBox="0 0 320 68" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="g" x1="0" x2="1">
+              <stop offset="0" stop-color="#00FF88"/>
+              <stop offset="1" stop-color="#007BFF"/>
+            </linearGradient>
+            <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="4" result="b"/>
+              <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <!-- EXITS wordmark -->
+          <g transform="translate(6,8)" fill="#222831" font-family="Segoe UI, Roboto, system-ui, -apple-system, 'Helvetica Neue', Arial" font-weight="700" font-size="40">
+            <text x="0" y="41">E<tspan dx="6"> </tspan></text>
+            <!-- Stylized X: node + connecting strokes -->
+            <g transform="translate(50,0)">
+              <path d="M0 14 L22 34 L44 14" stroke="url(#g)" stroke-width="8" stroke-linecap="round" fill="none" filter="url(#glow)"/>
+              <circle cx="22" cy="34" r="6" fill="#00FF88" stroke="#fff" stroke-width="1"/>
+            </g>
+            <text x="120" y="41">ITS</text>
+          </g>
+        </svg>
+        <span class="visually-hidden">ExITS - Expert IT Solutions</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#solutions">Solutions</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="btn icon-btn" aria-pressed="false" title="Toggle theme">🌗</button>
+        <button id="menuToggle" class="btn burger" aria-expanded="false" aria-controls="mobileMenu" title="Open menu">
+          <span class="burger-line"></span><span class="burger-line"></span><span class="burger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div id="mobileMenu" class="mobile-menu" hidden>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home" aria-label="Intro">
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1>ExITS — Expert IT Solutions</h1>
+          <p class="tagline">“Smart Solutions. Real Results.”</p>
+          <p class="lead">We simplify technology, automate workflows, and deliver scalable systems that drive measurable growth — from startups to enterprises across the Philippines.</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#contact">Get a Free Consultation</a>
+            <a class="btn ghost" href="#services">Explore Services</a>
+          </div>
+
+          <ul class="quick-stats" aria-hidden="true">
+            <li><strong>100+</strong> Projects Delivered</li>
+            <li><strong>50+</strong> Trusted Clients</li>
+            <li><strong>99.9%</strong> SLA Uptime Options</li>
+          </ul>
+        </div>
+
+        <div class="hero-right" aria-hidden="true">
+          <div class="device-mockup">
+            <svg viewBox="0 0 400 300" class="mock-screen" role="img" aria-label="Mockup">
+              <rect x="0" y="0" width="400" height="300" rx="12" fill="#f7fbff"/>
+              <g transform="translate(18,22)">
+                <rect width="364" height="256" rx="8" fill="url(#bg)"/>
+              </g>
+            </svg>
+            <div class="badge">Cloud • Automation • Security</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services" aria-label="Services">
+      <div class="container">
+        <h2 class="section-title">Core Services</h2>
+        <p class="section-sub">Expertise focused on results — tailored to your business.</p>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-icon">💻</div>
+            <h3>Custom Software Development</h3>
+            <p>Web, desktop, and mobile applications precisely tailored to your workflow and users.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">☁️</div>
+            <h3>Cloud & Server Solutions</h3>
+            <p>Secure hosting, deployment, CI/CD and infrastructure that scales with your business.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🔒</div>
+            <h3>Cybersecurity & Data Protection</h3>
+            <p>Risk assessments, defense-in-depth architectures, and recovery planning to protect continuity.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🧠</div>
+            <h3>IT Consulting & Integration</h3>
+            <p>Strategy, systems integration, and roadmap planning to bridge tech and business goals.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-icon">🏬</div>
+            <h3>Business Automation</h3>
+            <p>Smart inventory, POS, finance and HR solutions that reduce manual work and errors.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUTIONS / WHY -->
+    <section class="section alt" id="solutions" aria-label="Why ExITS">
+      <div class="container split">
+        <div>
+          <h2>Why choose ExITS?</h2>
+          <p>We combine engineering rigor with practical business sense. Our solutions are secure, maintainable, and built to help teams move faster.</p>
+
+          <ul class="checklist">
+            <li><strong>Excellence</strong> — Quality without compromise.</li>
+            <li><strong>Integrity</strong> — Transparent processes and honest pricing.</li>
+            <li><strong>Teamwork</strong> — Collaborative delivery with client involvement.</li>
+            <li><strong>Innovation</strong> — Continuous improvement and modern tech.</li>
+            <li><strong>Service</strong> — Your success defines ours.</li>
+          </ul>
+
+          <div class="cta-row">
+            <a class="btn primary" href="#contact">Start a Project</a>
+            <a class="btn ghost" href="#portfolio">See Our Work</a>
+          </div>
+        </div>
+
+        <div>
+          <div class="process">
+            <h3>Our Process</h3>
+            <ol>
+              <li>Consult → Understand business goals</li>
+              <li>Design → UX & architecture</li>
+              <li>Build → Agile sprints & continuous delivery</li>
+              <li>Secure → Testing, audits, and hardening</li>
+              <li>Operate → Monitoring, support & scaling</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section class="section" id="portfolio" aria-label="Portfolio">
+      <div class="container">
+        <h2 class="section-title">Portfolio</h2>
+        <p class="section-sub">Selected projects across web, cloud, and automation.</p>
+
+        <div class="filter-row">
+          <label for="filterSelect" class="visually-hidden">Filter projects</label>
+          <select id="filterSelect" class="filter-select" aria-label="Filter projects">
+            <option value="all">All</option>
+            <option value="web">Web Apps</option>
+            <option value="cloud">Cloud & Infra</option>
+            <option value="automation">Automation</option>
+            <option value="security">Security</option>
+          </select>
+        </div>
+
+        <div id="portfolioGrid" class="portfolio-grid" role="list">
+          <!-- Cards inserted static for now; JS handles filtering & lightbox -->
+          <article class="pf-card" data-type="web" role="listitem" tabindex="0">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360'><rect width='100%' height='100%' fill='%23007BFF'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='28' fill='white'>E-Commerce Platform</text></svg>" alt="E-Commerce Platform screenshot"/>
+            <div class="pf-meta">
+              <h4>E-Commerce Platform</h4>
+              <p>Custom online store with inventory, POS integration, and analytics.</p>
+              <button class="btn small viewBtn">View</button>
+            </div>
+          </article>
+
+          <article class="pf-card" data-type="cloud" role="listitem" tabindex="0">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360'><rect width='100%' height='100%' fill='%23002233'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='28' fill='%2300FF88'>Cloud Migration</text></svg>" alt="Cloud Migration project"/>
+            <div class="pf-meta">
+              <h4>Cloud Migration & CI/CD</h4>
+              <p>Lift-and-shift + improved observability and pipelines for fast deploys.</p>
+              <button class="btn small viewBtn">View</button>
+            </div>
+          </article>
+
+          <article class="pf-card" data-type="automation" role="listitem" tabindex="0">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360'><rect width='100%' height='100%' fill='%23004422'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='28' fill='%23FFFFEE'>Inventory Automation</text></svg>" alt="Inventory Automation"/>
+            <div class="pf-meta">
+              <h4>Inventory Automation</h4>
+              <p>Automated restock alerts, barcode integration, and reporting for retail chains.</p>
+              <button class="btn small viewBtn">View</button>
+            </div>
+          </article>
+
+          <article class="pf-card" data-type="security" role="listitem" tabindex="0">
+            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='640' height='360'><rect width='100%' height='100%' fill='%23000000'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-size='28' fill='%2300FF88'>Security Audit</text></svg>" alt="Security Audit"/>
+            <div class="pf-meta">
+              <h4>Security Audit & Remediation</h4>
+              <p>Comprehensive assessments, patching, and follow-up remediation plans.</p>
+              <button class="btn small viewBtn">View</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section alt small" id="testimonials" aria-label="Testimonials">
+      <div class="container">
+        <h2 class="section-title">What our clients say</h2>
+        <div class="testimonials" id="testimonials">
+          <div class="testimonial active">
+            <p>“ExITS redesigned our POS and cut checkout time in half. Their team delivered on time and under budget.”</p>
+            <cite>— Maria Santos, Retail Chain CEO</cite>
+          </div>
+          <div class="testimonial">
+            <p>“Their migration strategy avoided downtime and improved release cadence for our engineers.”</p>
+            <cite>— Anton Reyes, CTO</cite>
+          </div>
+          <div class="testimonial">
+            <p>“Clear, honest, and effective. Strong security practices and attentive support.”</p>
+            <cite>— Liza Cruz, Finance Director</cite>
+          </div>
+        </div>
+        <div class="testimonial-controls">
+          <button class="btn small" id="prevTest">Prev</button>
+          <button class="btn small" id="nextTest">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / VISION & MISSION -->
+    <section class="section" id="about" aria-label="About">
+      <div class="container about-grid">
+        <div>
+          <h2>Vision & Mission</h2>
+          <h3>Vision</h3>
+          <p>To become the Philippines’ most trusted partner in digital transformation — where every business achieves peak efficiency through smart technology.</p>
+          <h3>Mission</h3>
+          <p>To deliver expert, innovative, and cost-efficient IT solutions that empower clients to focus on what they do best — growing their business.</p>
+        </div>
+
+        <aside>
+          <h3>Core Values</h3>
+          <ul class="values">
+            <li><strong>Excellence</strong> — Quality without compromise.</li>
+            <li><strong>Integrity</strong> — Transparency & reliability.</li>
+            <li><strong>Teamwork</strong> — Collaboration first.</li>
+            <li><strong>Innovation</strong> — Continuous improvement.</li>
+            <li><strong>Service</strong> — Client success drives us.</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact" aria-label="Contact">
+      <div class="container">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-sub">Ready to transform? Tell us about your project.</p>
+
+        <div class="contact-grid">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" required minlength="2" placeholder="Juan Dela Cruz"/>
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required placeholder="name@company.com"/>
+            </div>
+
+            <div class="form-row">
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" placeholder="Company name"/>
+            </div>
+
+            <div class="form-row">
+              <label for="service">Service of interest</label>
+              <select id="service" name="service" required>
+                <option value="">Select</option>
+                <option>Custom Software Development</option>
+                <option>Cloud & Server Solutions</option>
+                <option>Cybersecurity</option>
+                <option>IT Consulting</option>
+                <option>Business Automation</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Brief project summary</label>
+              <textarea id="message" name="message" rows="5" required placeholder="Describe your needs, timeline, and budget (optional)"></textarea>
+            </div>
+
+            <div class="form-row actions">
+              <button type="submit" class="btn primary">Send Request</button>
+              <button type="reset" class="btn ghost">Reset</button>
+            </div>
+
+            <div id="formStatus" role="status" aria-live="polite" class="form-status"></div>
+          </form>
+
+          <div class="contact-info">
+            <h3>Reach Us</h3>
+            <p><strong>Location:</strong> Philippines</p>
+            <p><strong>Email:</strong> <a href="mailto:hello@exits.ph">hello@exits.ph</a></p>
+            <p><strong>Phone:</strong> +63 912 345 6789</p>
+
+            <div class="small-cta">
+              <a class="btn" href="mailto:hello@exits.ph">Email Us</a>
+              <a class="btn ghost" href="#portfolio">View Portfolio</a>
+            </div>
+
+            <h4 class="mt">Office Hours</h4>
+            <p>Mon — Fri: 9:00 — 18:00</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <strong>ExITS</strong>
+        <p>Smart Solutions. Real Results.</p>
+        <small>© <span id="year"></span> ExITS. All rights reserved.</small>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a> •
+        <a href="#services">Services</a> •
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox modal -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lightbox-content" role="document">
+      <button class="lightbox-close btn" id="lbClose" aria-label="Close">✕</button>
+      <img id="lbImg" alt="" />
+      <div id="lbCaption"></div>
+    </div>
+  </div>
+
+  <!-- Load JavaScript -->
+  <script src="script.js" defer></script>
+  
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "ExITS - Expert IT Solutions",
+    "alternateName": "ExITS",
+    "url": "https://exits.ph",
+    "logo": "https://exits.ph/logo.png",
+    "description": "Leading IT solutions provider in the Philippines offering custom software development, cloud services, cybersecurity, and business automation.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "PH",
+      "addressRegion": "Philippines"
+    },
+    "email": "hello@exits.ph",
+    "telephone": "+63-912-345-6789",
+    "sameAs": [
+      "https://www.linkedin.com/company/exits-ph",
+      "https://twitter.com/exits_ph",
+      "https://facebook.com/exits.ph"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+63-912-345-6789",
+      "contactType": "customer service",
+      "areaServed": "PH",
+      "availableLanguage": ["en", "fil"]
+    }
+  }
+  </script>
+</body>
+</html>
